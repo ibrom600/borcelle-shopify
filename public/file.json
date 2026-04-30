@@ -1,0 +1,333 @@
+{
+    "hero" : [
+        
+        {
+            "src" : "/imgs/868322-e-commerce-and-omnichannel-distribution-in-logistics.jpg"
+        },
+        {
+            "src" : "/imgs/Ecommerce-Online.jpeg"
+        },
+        {
+            "src" : "/imgs/e-commerce-free.jpeg"
+        },
+        {
+            "src" : "/imgs/welcome.jpg"
+        }
+        
+        
+    ]
+    ,
+    "offers" : [
+        {
+            "title" : "Smart watches",
+            "sale" : "15%",
+            "src" :"/imgs/Watch.png"
+
+        
+        },
+        {
+            "title" : "Laptops",
+            "sale" : "15%",
+            "src" :"/imgs/laptop.png"
+
+        
+        },
+        {
+            "title" : "GoPro cameras",
+            "sale" : "15%",
+            "src" :"/imgs/Camera.png"
+
+        
+        },
+        {
+            "title" : "Headphones",
+            "sale" : "15%",
+            "src" :"/imgs/headphone.png"
+
+        
+        },
+        {
+            "title" : "Canon camreras",
+            "sale" : "15%",
+            "src" :"/imgs/mobile.png"
+
+        
+        }
+    ],
+
+    "source1" : [
+        {
+            "title" : "Soft chairs",
+            "price" : "From USD 19",
+            "img" : "/imgs/SofaChair.png"
+        },
+        {
+            "title" : "Soft chairs",
+            "price" : "From USD 19",
+            "img" : "/imgs/Lamp.png"
+        },
+        {
+            "title" : "Soft chairs",
+            "price" : "From USD 19",
+            "img" : "/imgs/dishes.png"
+        },
+        {
+            "title" : "Soft chairs",
+            "price" : "From USD 19",
+            "img" : "/imgs/jar.png"
+        },
+        {
+            "title" : "Soft chairs",
+            "price" : "From USD 19",
+            "img" : "/imgs/mixer.png"
+        },
+        {
+            "title" : "Soft chairs",
+            "price" : "From USD 19",
+            "img" : "/imgs/blender.png"
+        },
+        {
+            "title" : "Soft chairs",
+            "price" : "From USD 19",
+            "img" : "/imgs/appliance.png"
+        },
+        {
+            "title" : "Soft chairs",
+            "price" : "From USD 19",
+            "img" : "/imgs/plant.png"
+        }
+    ],
+    "source2" : [
+        {
+            "title" : "Soft chairs",
+            "price" : "From USD 19",
+            "img" : "/imgs/miniWatch.png"
+        },
+        {
+            "title" : "Soft chairs",
+            "price" : "From USD 19",
+            "img" : "/imgs/miniCamera.png"
+        },
+        {
+            "title" : "Soft chairs",
+            "price" : "From USD 19",
+            "img" : "/imgs/miniHead.png"
+        },
+        {
+            "title" : "Soft chairs",
+            "price" : "From USD 19",
+            "img" : "/imgs/Contain.png"
+        },
+        {
+            "title" : "Soft chairs",
+            "price" : "From USD 19",
+            "img" : "/imgs/miniHead2.png"
+        },
+        {
+            "title" : "Soft chairs",
+            "price" : "From USD 19",
+            "img" : "/imgs/miniLaptop.png"
+        },
+        {
+            "title" : "Soft chairs",
+            "price" : "From USD 19",
+            "img" : "/imgs/Tablet.png"
+        },
+        {
+            "title" : "Soft chairs",
+            "price" : "From USD 19",
+            "img" : "/imgs/miniPhone.png"
+        }
+    ],
+    "items" : [
+        {
+            "img" : "/imgs/bigMobile.png",
+            "desc" : "T-shirts with multiple colors, for men",
+            "price" : "19$"
+            
+        },
+        {
+            "img" : "/imgs/bigHead.png",
+            "desc" : "T-shirts with multiple colors, for men",
+            "price" : "19$"
+            
+        },
+        {
+            "img" : "/imgs/bigWatch.png",
+            "desc" : "T-shirts with multiple colors, for men",
+            "price" : "19$"
+            
+        },
+        {
+            "img" : "/imgs/bigHead.png",
+            "desc" : "T-shirts with multiple colors, for men",
+            "price" : "19$"
+            
+        },
+        {
+            "img" : "/imgs/bigWatch.png",
+            "desc" : "T-shirts with multiple colors, for men",
+            "price" : "19$"
+            
+        },
+        {
+            "img" : "/imgs/bigMobile.png",
+            "desc" : "T-shirts with multiple colors, for men",
+            "price" : "19$"
+            
+        },
+        {
+            "img" : "/imgs/bigHead.png",
+            "desc" : "T-shirts with multiple colors, for men",
+            "price" : "19$"
+            
+        },
+        {
+            "img" : "/imgs/bigWatch.png",
+            "desc" : "T-shirts with multiple colors, for men",
+            "price" : "19$"
+            
+        },
+        {
+            "img" : "/imgs/bigMobile.png",
+            "desc" : "T-shirts with multiple colors, for men",
+            "price" : "19$"
+            
+        },
+        {
+            "img" : "/imgs/bigHead.png",
+            "desc" : "T-shirts with multiple colors, for men",
+            "price" : "19$"
+            
+        }
+    ],
+    "extra" : [
+        {
+            "img" : "/imgs/forth1.png",
+            "iconImg" : "/imgs/search.png",
+            "desc": "Source from Industry Hubs"
+        },
+        {
+            "img" : "/imgs/forth2.png",
+            "iconImg" : "/imgs/search.png",
+            "desc": "Source from Industry Hubs"
+        },
+        {
+            "img" : "/imgs/forth3.png",
+            "iconImg" : "/imgs/search.png",
+            "desc": "Source from Industry Hubs"
+        },
+        {
+            "img" : "/imgs/forth4.png",
+            "iconImg" : "/imgs/search.png",
+            "desc": "Source from Industry Hubs"
+        }
+    ],
+    "datas" : [
+        {
+            "img" : "/imgs/bigHead.png",
+            "name" : "Canon Cmera EOS 2000, Black 10x zoom",
+            "price" : "$998",
+            "desc" : "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua"
+            
+        },
+        {
+            "img" : "/imgs/bigIphone.png",
+            "name" : "Canon Cmera EOS 2000, Black 10x zoom",
+            "price" : "$998",
+            "desc" : "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua"
+
+            
+        },
+        {
+            "img" : "/imgs/bigLap.png",
+            "name" : "Canon Cmera EOS 2000, Black 10x zoom",
+            "price" : "$998",
+            "desc" : "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua"
+
+        },
+        {
+            "img" : "/imgs/bigWatch.png",
+            "name" : "Canon Cmera EOS 2000, Black 10x zoom",
+            "price" : "$998",
+            "desc" : "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua"
+
+        },
+        {
+            "img" : "/imgs/bigTab.png",
+            "name" : "Canon Cmera EOS 2000, Black 10x zoom",
+            "price" : "$998",
+            "desc" : "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua"
+
+        },
+        {
+            "img" : "/imgs/bigHead.png",
+            "name" : "Canon Cmera EOS 2000, Black 10x zoom",
+            "price" : "$998",
+            "desc" : "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua"
+
+        },
+        {
+            "img" : "/imgs/bigWatch.png",
+            "name" : "Canon Cmera EOS 2000, Black 10x zoom",
+            "price" : "$998",
+            "desc" : "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua"
+
+        },
+        {
+            "img" : "/imgs/bigIphone.png",
+            "name" : "Canon Cmera EOS 2000, Black 10x zoom",
+            "price" : "$998",
+            "desc" : "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua"
+
+        },
+        {
+            "img" : "/imgs/bigIphone.png",
+            "name" : "Canon Cmera EOS 2000, Black 10x zoom",
+            "price" : "$998",
+            "desc" : "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua"
+
+        },
+        {
+            "img" : "/imgs/bigIphone.png",
+            "name" : "Canon Cmera EOS 2000, Black 10x zoom",
+            "price" : "$998",
+            "desc" : "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua"
+
+        }
+
+    ],
+    "mini" : [
+        {
+            "img" : "public/imgs/miniCamera.png",
+            "name" : "Men Blazers Sets Elegant Formal",
+            "price" : "$7.00 - $99.50"
+        },
+        {
+            "img" : "public/imgs/miniCamera.png",
+            "name" : "Men Blazers Sets Elegant Formal",
+            "price" : "$7.00 - $99.50"
+        },
+        {
+            "img" : "public/imgs/miniCamera.png",
+            "name" : "Men Blazers Sets Elegant Formal",
+            "price" : "$7.00 - $99.50"
+        },
+        {
+            "img" : "public/imgs/miniCamera.png",
+            "name" : "Men Blazers Sets Elegant Formal",
+            "price" : "$7.00 - $99.50"
+        },
+        {
+            "img" : "public/imgs/miniCamera.png",
+            "name" : "Men Blazers Sets Elegant Formal",
+            "price" : "$7.00 - $99.50"
+        },
+        {
+            "img" : "public/imgs/miniCamera.png",
+            "name" : "Men Blazers Sets Elegant Formal",
+            "price" : "$7.00 - $99.50"
+        }
+    ]
+
+}
