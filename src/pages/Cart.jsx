@@ -17,7 +17,7 @@ const Cart = () => {
           <Row>
             <Col lg={9}>
               <Row className="">
-                {cart.map((p) => (
+                {cart.filter((crt) => crt.product).map((p) => (
                   <MyCartElement
                     name={p.product.name}
                     price={p.product.price}
@@ -53,7 +53,7 @@ const Cart = () => {
                 <div className="d-flex justify-content-between mb-3">
                   <div>Subtotal:</div>
                   <div>
-                    {cart.reduce(
+                    {cart.filter((crt) => crt.product).reduce(
                       (total, crt) =>
                         total +
                         Number(crt.product.price) * Number(crt.quantity),
@@ -77,7 +77,7 @@ const Cart = () => {
                 >
                   <div>Subtotal:</div>
                   <div>
-                    {cart.reduce(
+                    {cart.filter((crt) => crt.product).reduce(
                       (total, crt) =>
                         total +
                         Number(crt.product.price) * Number(crt.quantity),

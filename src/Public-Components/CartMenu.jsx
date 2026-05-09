@@ -49,7 +49,7 @@ function CartMenu() {
         </Offcanvas.Header>
 
         <Offcanvas.Body>
-          {cart.map((crt, i) => (
+          {cart.filter((crt) => crt.product !== null).map((crt, i) => (
             <CartElement
               key={crt.product.id}
               id={crt.product.id}
@@ -64,7 +64,7 @@ function CartMenu() {
           <div className="d-flex justify-content-between">
             <div>Subtotal:</div>
             <div>
-              {cart.reduce(
+              {cart .filter((crt) => crt.product).reduce(
                 (total, crt) =>
                   total + Number(crt.product.price) * Number(crt.quantity),
                 0,

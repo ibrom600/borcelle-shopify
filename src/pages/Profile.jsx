@@ -137,13 +137,25 @@ const Profile = () => {
             alt=""
             style={{ cursor: "zoom-in" }}
           />
+          {/* onClick={() => {
+                  
+                }} */}
         </a>
         <h2 className="profile-name-custom">{form.name}</h2>
         <p className="profile-email-custom">{form.email}</p>
+        <div>
+          <button className="profile-edit-btn-custom me-1" onClick={()=>{
+            localStorage.removeItem("token");
 
-        <button className="profile-edit-btn-custom" onClick={handleShow}>
-          Edit Profile
-        </button>
+            window.location.href = "/";
+          }}>
+            <i className="bi bi-box-arrow-right"></i> Log out
+          </button>
+          <button className="profile-edit-btn-custom" onClick={handleShow}>
+            Edit Profile
+          </button>
+        </div>
+       
       </div>
 
       <Container className="mt-5">

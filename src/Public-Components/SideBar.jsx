@@ -156,16 +156,27 @@ function Example() {
                 onClick={() => {
                   localStorage.removeItem("token");
 
-                  window.location.href = "/login";
+                  window.location.href = "/";
                 }}
               >
                 <NavLink to="">
-                  <div className="d-flex align-items-center gap-4 ">
+                  {token
+                  ?
+                    <div className="d-flex align-items-center gap-4 ">
                     <div>
                       <i className="bi bi-box-arrow-left icon-sidebar"></i>
                     </div>
-                    <div className="nav-sidebar">Log out</div>
+                    <div className="nav-sidebar">
+                      
+                        Log out
+                     
+                      
+                    </div>
                   </div>
+                  :
+                    <div></div>
+                  }
+                  
                 </NavLink>
               </div>
             </div>

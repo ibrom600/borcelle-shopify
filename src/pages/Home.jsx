@@ -49,9 +49,7 @@ const Home = () => {
         <Row className="mrr">
           <Col
             lg={12}
-            data-aos="flip-left"
-            data-aos-easing="ease-out-cubic"
-            data-aos-duration="2000"
+            
           >
             <Hero images={hero} />
           </Col>

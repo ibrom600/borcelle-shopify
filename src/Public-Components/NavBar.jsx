@@ -32,6 +32,7 @@ const NavBar = () => {
 
   useEffect(() => {
     AOS.init({
+      
       disable: "phone",
       duration: 700,
       easing: "ease-out-cubic",
@@ -121,7 +122,13 @@ const NavBar = () => {
 
                   </div>
                   <div className='link'>
-                    profile
+                    {token
+                    ?
+                      "profile"
+                    :
+                      "sign in"
+                    }
+                    
                   </div>
                  </div>
                     

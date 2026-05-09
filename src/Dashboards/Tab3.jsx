@@ -6,9 +6,10 @@ import { toast } from "react-toastify";
 import { useApp } from "../context/Context";
 import { Modal, Button } from "react-bootstrap";
 import { Accordion } from "react-bootstrap";
+import Spinner from 'react-bootstrap/Spinner';
 
 const Tab3 = () => {
-  const { token } = useApp();
+  const { token  } = useApp();
   const [products, setProducts] = useState([]);
   const [productss, setProductss] = useState([]);
   const [features, setFeature] = useState("roww");
@@ -19,7 +20,9 @@ const Tab3 = () => {
   const [selectedCategories, setSelectedCategories] = useState([]);
   const [sort, setSort] = useState("asc");
   const [loading, setLoading] = useState(true);
+  const [loading2, setLoading2] = useState(true);
   const [page, setPage] = useState(1);
+  const [mine, setMine] = useState(1);
   const [lastPage, setLastPage] = useState(1);
   const { searchh, setSearchh } = useApp();
 
@@ -35,9 +38,17 @@ const Tab3 = () => {
     params.append("category_id", id);
   });
 
+  params.set("mine", 1);
+
   useEffect(() => {
     fetch(
-      `${APIS.baseUrl}${APIS.endPoints.product}?order_by=${orderby}&order=${sort}&price_from=${from}&price_to=${to}&search=${search} ${searchh}&${params.toString()}&page=${page}`,
+      `${APIS.baseUrl}${APIS.endPoints.product}?order_by=${orderby}&order=${sort}&price_from=${from}&price_to=${to}&search=${search}&${params.toString()}&page=${page}&${params.toString()}`,{
+        headers: {
+          Authorization: `Bearer ${token}`,
+          Accept: "application/json",
+        },
+      }
+      
     )
       .then((res) => {
         if (!res.ok) {
@@ -46,8 +57,9 @@ const Tab3 = () => {
         return res.json();
       })
       .then((data) => {
-        console.log("DATA:", data);
+        console.log("user:", data);
         setProducts(data.data);
+        
         setProductss(data);
         setLoading(false);
         setLastPage(data.meta.last_page);
@@ -56,7 +68,7 @@ const Tab3 = () => {
     if (localStorage.getItem("column")) {
       setFeature("coll");
     }
-  }, [orderby, from, search, sort, to, selectedCategories, page, searchh]);
+  }, [orderby, from, search, sort, to, selectedCategories, page, searchh , mine]);
 
   //      if(loading === true){
   //     return <Loading/>
@@ -88,7 +100,7 @@ const Tab3 = () => {
     dataToSend.append("price", prodct.price);
     dataToSend.append("category_id", prodct.category_id);
     dataToSend.append("image", prodct.image);
-
+    setLoading2(false)
     fetch(`${APIS.baseUrl}/product`, {
       method: "POST",
       headers: {
@@ -110,7 +122,7 @@ const Tab3 = () => {
         toast.success("Product added successfully");
         setShow(false);
 
-        setPdcts((prev) => [...prev, data.data]);
+        setPdcts((prev) => [...prev, { ...data.data }]);
 
         setProdct({
           name: "",
@@ -123,7 +135,10 @@ const Tab3 = () => {
       .catch((err) => {
         toast.error(err.message);
         setShow(true);
-      });
+      })
+      .finally(()=>{
+        setLoading2(true)
+      })
   };
 
   return (
@@ -212,13 +227,21 @@ const Tab3 = () => {
               </Modal.Body>
 
               <Modal.Footer>
+               
                 <Button
                   className="btn12"
                   onClick={() => {
                     addProduct();
                   }}
                 >
-                  Add Product
+                 {!loading2
+                 ?
+                  <Spinner animation="border" role="status">
+                  <span className="visually-hidden">Loading...</span>
+                </Spinner>
+                 :
+                  "Add"
+                 }
                 </Button>
                 <Button
                   className="w-100"

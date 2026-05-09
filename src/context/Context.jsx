@@ -150,6 +150,7 @@ export const AppProvider = ({ children }) => {
       })
       .then((data) => {
         setCart(data.data);
+        console.log("cart" , data)
       });
   };
   /************************* add to cart ***********************/

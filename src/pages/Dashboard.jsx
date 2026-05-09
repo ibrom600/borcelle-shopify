@@ -7,12 +7,13 @@ import Tab1 from "../Dashboards/Tab1";
 import Tab2 from "../Dashboards/Tab2";
 import { Navigate, useNavigate } from "react-router-dom";
 import Tab3 from "../Dashboards/Tab3";
+import Warning from "../Dashboards/Warning";
 
 const Dashboard = () => {
   const navigate = useNavigate();
   const token = localStorage.getItem("token");
   if (!token) {
-    return;
+    return <Warning/>
   }
   return (
     <>
