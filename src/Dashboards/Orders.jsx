@@ -48,7 +48,7 @@ const Orders = ({
         setOrderShow(data.data);
         setProductShow(data.data.orderProducts);
       })
-      .catch((err) => console.log(err))
+      .catch((err) => {})
       .finally(() => {
         setLoading(false);
       });

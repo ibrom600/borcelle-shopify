@@ -31,15 +31,12 @@ const Home = () => {
         }
       })
       .then((data) => {
-        console.log(data);
         setPdct(data.offers);
         setPdct2(data.source1);
         setPdct3(data.source2);
         setPdct4(data.items);
         setPdct5(data.extra);
-        console.log(data.extra);
         setHero(data.hero);
-        console.log("src = " + hero);
       });
   }, []);
 
@@ -64,8 +61,7 @@ const Home = () => {
             <Swiper
               spaceBetween={0}
               loop={true}
-              onSlideChange={() => console.log("slide change")}
-              onSwiper={(swiper) => console.log(swiper)}
+
               breakpoints={{
                 400: {
                   slidesPerView: 2,

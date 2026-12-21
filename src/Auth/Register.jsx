@@ -33,7 +33,6 @@ const Login = () => {
       body: dataToSend,
     })
       .then((res) => {
-        console.log(res);
         if (!res.ok) {
           return res.json().then((serverError) => {
             throw new Error(serverError.message);
@@ -42,14 +41,12 @@ const Login = () => {
         return res.json();
       })
       .then((data) => {
-        console.log(data);
         localStorage.setItem("temp_loggin", JSON.stringify(data.data.phone));
         toast.success("success");
         navigate("/login");
       })
       .catch((err) => {
         toast.error(err.message);
-        console.log(err);
       })
       .finally(() => {
         setLoading(false);

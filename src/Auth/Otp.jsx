@@ -1,6 +1,5 @@
 import React, { useEffect, useState } from "react";
 import OtpInput from "react-otp-input";
-import OTPInput, { ResendOTP } from "otp-input-react";
 import Spinner from "react-bootstrap/Spinner";
 import { NavLink, useNavigate } from "react-router";
 import { APIS } from "../services/Services";
@@ -40,7 +39,6 @@ const Otp = () => {
 
   const CallLoginAPI = () => {
     setLoading(true);
-    console.log(OtpPayLoad);
     fetch(`${APIS.baseUrl}${APIS.endPoints.verify}`, {
       method: "POST",
       headers: {
@@ -51,7 +49,6 @@ const Otp = () => {
       body: JSON.stringify(OtpPayLoad),
     })
       .then((res) => {
-        console.log(res);
         if (!res.ok) {
           return res.json().then((serverError) => {
             throw new Error(serverError.message);
@@ -60,11 +57,9 @@ const Otp = () => {
         return res.json();
       })
       .then((data) => {
-        console.log(data);
         // setRephone(localStorage.getItem('temp_loggin'))
         localStorage.setItem("userData", JSON.stringify(data));
         // localStorage.removeItem('temp_loggin')
-        console.log(data.data.token);
         localStorage.setItem("token", data.data.token);
         toast.success("Success");
         toast.success("you will be directed to the home page");
@@ -75,7 +70,6 @@ const Otp = () => {
       })
       .catch((err) => {
         toast.error(err.message);
-        console.log(err);
       })
       .finally(() => {
         setLoading(false);
@@ -94,7 +88,6 @@ const Otp = () => {
       }),
     })
       .then((res) => {
-        console.log(res);
         if (!res.ok) {
           return res.json().then((serverError) => {
             throw new Error(serverError.message);
@@ -252,12 +245,13 @@ const Otp = () => {
                 />
               </div>
               <div className="resend-wrapper">
-                <ResendOTP
+                <button
+                  type="button"
                   className="resend"
-                  maxTime={7}
-                  timeInterval={1000}
-                  onResendClick={resendOtp}
-                />
+                  onClick={resendOtp}
+                >
+                  Resend OTP
+                </button>
               </div>
               <button className="btn5">
                 {loading ? (

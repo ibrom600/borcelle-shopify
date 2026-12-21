@@ -57,14 +57,13 @@ const Tab3 = () => {
         return res.json();
       })
       .then((data) => {
-        console.log("user:", data);
         setProducts(data.data);
         
         setProductss(data);
         setLoading(false);
         setLastPage(data.meta.last_page);
       })
-      .catch((err) => console.log("ERROR:", err));
+      .catch((err) => {});
     if (localStorage.getItem("column")) {
       setFeature("coll");
     }

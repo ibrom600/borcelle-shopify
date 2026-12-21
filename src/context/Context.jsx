@@ -150,7 +150,6 @@ export const AppProvider = ({ children }) => {
       })
       .then((data) => {
         setCart(data.data);
-        console.log("cart" , data)
       });
   };
   /************************* add to cart ***********************/
@@ -291,7 +290,6 @@ export const AppProvider = ({ children }) => {
         coupon_code: "c2026",
       }),
     }).then((res) => {
-      console.log(res);
       if (!res.ok) {
         return res.json().then((serverError) => {
           throw new Error(serverError.message);
@@ -316,7 +314,6 @@ export const AppProvider = ({ children }) => {
       },
     })
       .then((res) => {
-        console.log(res);
         if (!res.ok) {
           return res.json().then((serverError) => {
             throw new Error(serverError.message);
@@ -325,7 +322,6 @@ export const AppProvider = ({ children }) => {
         return res.json();
       })
       .then((data) => {
-        console.log("orders", data);
         setF_order(data.data);
         setCancelid(data.data.map((order) => order.id));
         setLoading3(false);
@@ -346,7 +342,6 @@ export const AppProvider = ({ children }) => {
       }),
     })
       .then((res) => {
-        console.log(res);
         if (!res.ok) {
           return res.json().then((serverError) => {
             throw new Error(serverError.message);
@@ -355,8 +350,6 @@ export const AppProvider = ({ children }) => {
         return res.json();
       })
       .then((data) => {
-        console.log("cancel success", data);
-
         setF_order((prev) => prev.filter((order) => order.id !== id));
       });
   };

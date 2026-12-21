@@ -51,7 +51,6 @@ const RightSide = () => {
         return res.json();
       })
       .then((data) => {
-        console.log(data);
         // setShow(true);
         setLoading(true);
         toast.success("sent has success");

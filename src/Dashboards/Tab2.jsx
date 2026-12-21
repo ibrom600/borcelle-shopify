@@ -14,7 +14,7 @@ const Tab2 = () => {
       .then((res) => {
         setOrders(res.data);
       })
-      .catch((err) => console.log(err));
+      .catch((err) => {});
   }, []);
 
   const cancel = (id) => {

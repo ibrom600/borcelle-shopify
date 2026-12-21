@@ -1,5 +1,5 @@
 export const APIS = {
-  baseUrl: "https://training.tamkeen-dev.com/tamkeenstore/public/api",
+  baseUrl: import.meta.env.VITE_API_BASE_URL || "https://training.tamkeen-dev.com/tamkeenstore/public/api",
   productUrl : "https://dummyjson.com/products",
   
   endPoints: {
