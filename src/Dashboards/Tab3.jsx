@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from "react";
-import Pdcts from "./pdcts";
+import Pdcts from "./Pdcts";
 import { Col, Container, Row } from "react-bootstrap";
 import { APIS } from "../services/Services";
 import { toast } from "react-toastify";
